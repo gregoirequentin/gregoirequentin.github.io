@@ -351,6 +351,26 @@ html, body { hyphens: none; -webkit-hyphens: none; }
 .btn-logo { display: inline-flex; align-items: center; gap: .6rem; }
 .btn-logo img { width: 1.5rem; height: 1.5rem; border-radius: 4px; flex: none; }
 
+/* ===== Grands écrans (Mac, écrans larges, télé, vidéoprojecteur) =====
+   Le contenu s'élargit et le texte grossit un peu, pour ne pas rester dans une colonne étroite au milieu. */
+@media (min-width: 1500px) {
+  :root { --largeur: 1360px; }
+  html { font-size: 106.25%; }
+  .hero-photo { width: clamp(300px, 22vw, 380px); }
+}
+@media (min-width: 1900px) {
+  :root { --largeur: 1620px; }
+  html { font-size: 118.75%; }
+  .hero-photo { width: clamp(340px, 20vw, 440px); }
+  .logo-org { max-height: 88px; max-width: 260px; }
+}
+@media (min-width: 2400px) {
+  :root { --largeur: 1960px; }
+  html { font-size: 137.5%; }
+  .hero-photo { width: clamp(380px, 18vw, 520px); }
+  .logo-org { max-height: 104px; max-width: 300px; }
+}
+
 </style>
 </head>
 <body>
